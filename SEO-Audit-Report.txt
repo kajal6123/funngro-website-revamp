@@ -1,0 +1,8 @@
+FUNNGRO WEBSITE SEO AUDIT - FILL-IN TEMPLATE
+(Same content as SEO-Audit-Report.pdf. Run the tests on https://www.funngro.com/ yourself and write real results.)
+
+Tools: PageSpeed Insights, Mobile-Friendly test, View Source, /robots.txt, /sitemap.xml
+Checks: title, meta description, H1/H2 structure, canonical, robots/sitemap, image alt, mobile+desktop score, LCP/INP/CLS, broken links, HTTPS/OG tags, schema, internal links.
+For each: Result + Suggested improvement. End with Top 3 priorities.
+
+Implemented in revamp: unique titles/descriptions, one H1 per page, canonicals, OG tags, JSON-LD, robots.txt, sitemap.xml, responsive layout.

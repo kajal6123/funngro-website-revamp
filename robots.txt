@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kajal6123.github.io/funngro-website-revamp/sitemap.xml
